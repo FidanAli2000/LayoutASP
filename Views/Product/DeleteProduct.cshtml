@@ -1,0 +1,12 @@
+﻿@model Product
+
+<form asp-controller="Product" asp-action="DeleteProdutc">
+	<div class="mb-3">
+		<label class="form-label">Product Id</label>
+		<input asp-for="Id" class="form-control" />
+	</div>
+	<button type="submit" class="btn btn-danger" asp-controller="Product" asp-action="DeleteProduct">Delete</button>
+	<a asp-action="GetAllProducts" class="btn btn-secondary ms-2">Cancel</a>
+
+
+</form>

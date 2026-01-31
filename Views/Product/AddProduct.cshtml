@@ -1,0 +1,28 @@
+﻿@model Product
+
+<form asp-controller="Product" asp-action="AddProduct" method="post">
+
+    <div class="mb-3">
+        <label class="form-label">Id</label>
+        <input asp-for="Id" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Product Name</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Price</label>
+        <input asp-for="Price" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Description</label>
+        <input asp-for="Description" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Add</button>
+    <a asp-action="Index" class="btn btn-secondary ms-2">Cancel</a>
+
+</form>
